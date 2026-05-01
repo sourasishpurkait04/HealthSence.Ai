@@ -1,0 +1,7 @@
+backend/.env
+frontend/.env
+frontend/.vite-dev.log
+frontend/.vite-dev.err
+frontend/vite-dev.log
+frontend/vite-dev.err
+frontend/vite-dev.err.log
